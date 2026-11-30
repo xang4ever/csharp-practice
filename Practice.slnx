@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="DataTypes.Task1/DataTypes.Task1.csproj" />
   <Project Path="DataTypes.Task2/DataTypes.Task2.csproj" />
+  <Project Path="Oop.Task1/Oop.Task1.csproj" Id="4a72e4ec-528d-4108-9daf-84dd77b64a13" />
 </Solution>
