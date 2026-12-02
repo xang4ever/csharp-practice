@@ -2,5 +2,6 @@
   <Project Path="Collections.Task1/Collections.Task1.csproj" Id="174b1d0d-73ce-419a-9a3a-b3b70f93e0f0" />
   <Project Path="DataTypes.Task1/DataTypes.Task1.csproj" />
   <Project Path="DataTypes.Task2/DataTypes.Task2.csproj" />
+  <Project Path="Delegates.Task1/Delegates.Task1.csproj" Id="f3f0338b-edf0-4cf7-accb-830704c77cc9" />
   <Project Path="Oop.Task1/Oop.Task1.csproj" Id="4a72e4ec-528d-4108-9daf-84dd77b64a13" />
 </Solution>
