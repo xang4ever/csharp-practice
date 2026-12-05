@@ -1,4 +1,6 @@
 <Solution>
+  <Project Path="BookingSystem.Tests/BookingSystem.Tests.csproj" Id="c66c600a-460c-49ec-91c7-a50a589b4888" />
+  <Project Path="BookingSystem/BookingSystem.csproj" Id="cc9016ba-e320-43f3-8da3-29e6f77bbda5" />
   <Project Path="Collections.Task1/Collections.Task1.csproj" Id="174b1d0d-73ce-419a-9a3a-b3b70f93e0f0" />
   <Project Path="DataTypes.Task1/DataTypes.Task1.csproj" />
   <Project Path="DataTypes.Task2/DataTypes.Task2.csproj" />
