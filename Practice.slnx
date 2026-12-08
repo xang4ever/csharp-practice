@@ -6,7 +6,6 @@
   <Project Path="DataTypes.Task1/DataTypes.Task1.csproj" />
   <Project Path="DataTypes.Task2/DataTypes.Task2.csproj" />
   <Project Path="Delegates.Task1/Delegates.Task1.csproj" Id="f3f0338b-edf0-4cf7-accb-830704c77cc9" />
-  <Project Path="FinanceTracker/FinanceTracker.csproj" Id="373dd7f8-3143-43f1-af25-1190061a86ad" />
   <Project Path="Oop.Task1/Oop.Task1.csproj" Id="4a72e4ec-528d-4108-9daf-84dd77b64a13" />
   <Project Path="StoreAnalytics/StoreAnalytics.csproj" Id="08fe1ce0-9647-47b7-9280-7eb08e606db7" />
 </Solution>
