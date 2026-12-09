@@ -37,14 +37,31 @@ builder.Services.AddCors(options =>
 
 var app = builder.Build();
 
+// На хостинге нет консоли для миграций, поэтому применяем их при запуске.
+using (var scope = app.Services.CreateScope())
+{
+    var context = scope.ServiceProvider.GetRequiredService<FinanceDbContext>();
+    await context.Database.MigrateAsync();
+}
+
 // Swagger доступен во всех средах, чтобы его можно было открыть и на хостинге.
 app.UseSwagger();
 app.UseSwaggerUI();
 
-app.UseHttpsRedirection();
+// Перенаправление на https нужно только при локальной разработке.
+if (app.Environment.IsDevelopment())
+{
+    app.UseHttpsRedirection();
+}
+
+// Отдаём собранный интерфейс из папки wwwroot.
+app.UseDefaultFiles();
+app.UseStaticFiles();
+
 app.UseCors("Frontend");
 app.MapControllers();
 
-app.MapGet("/", () => Results.Redirect("/swagger"));
+// Любой другой адрес открывает интерфейс.
+app.MapFallbackToFile("index.html");
 
 app.Run();

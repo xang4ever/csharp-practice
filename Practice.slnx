@@ -1,0 +1,12 @@
+<Solution>
+  <Project Path="BookingSystem.Tests/BookingSystem.Tests.csproj" Id="c66c600a-460c-49ec-91c7-a50a589b4888" />
+  <Project Path="BookingSystem/BookingSystem.csproj" Id="cc9016ba-e320-43f3-8da3-29e6f77bbda5" />
+  <Project Path="Collections.Task1/Collections.Task1.csproj" Id="174b1d0d-73ce-419a-9a3a-b3b70f93e0f0" />
+  <Project Path="DataAccess.Crud/DataAccess.Crud.csproj" Id="e2093b5f-dba8-48e7-9aca-2431ebc03b6a" />
+  <Project Path="DataTypes.Task1/DataTypes.Task1.csproj" />
+  <Project Path="DataTypes.Task2/DataTypes.Task2.csproj" />
+  <Project Path="Delegates.Task1/Delegates.Task1.csproj" Id="f3f0338b-edf0-4cf7-accb-830704c77cc9" />
+  <Project Path="FinanceTracker/FinanceTracker.csproj" Id="373dd7f8-3143-43f1-af25-1190061a86ad" />
+  <Project Path="Oop.Task1/Oop.Task1.csproj" Id="4a72e4ec-528d-4108-9daf-84dd77b64a13" />
+  <Project Path="StoreAnalytics/StoreAnalytics.csproj" Id="08fe1ce0-9647-47b7-9280-7eb08e606db7" />
+</Solution>
