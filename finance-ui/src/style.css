@@ -1,0 +1,175 @@
+:root {
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color: #1f2933;
+  background: #f4f6f8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.app {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
+
+.app-header h1 {
+  margin: 0 0 16px;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.tabs button.active {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: #fff;
+}
+
+.card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.form {
+  display: grid;
+  gap: 12px;
+}
+
+.form h3 {
+  margin: 0;
+}
+
+label {
+  display: grid;
+  gap: 4px;
+  font-size: 14px;
+}
+
+label.checkbox,
+label.radio {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+input,
+select,
+button {
+  font: inherit;
+  padding: 8px 10px;
+  border: 1px solid #cbd2d9;
+  border-radius: 6px;
+  background: #fff;
+}
+
+input[type='checkbox'],
+input[type='radio'] {
+  padding: 0;
+}
+
+button {
+  cursor: pointer;
+}
+
+button.primary {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: #fff;
+}
+
+button.danger {
+  color: #b91c1c;
+  border-color: #fca5a5;
+}
+
+.actions,
+.row-actions,
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  padding: 10px 8px;
+  text-align: left;
+  border-bottom: 1px solid #e4e7eb;
+}
+
+.table .num {
+  text-align: right;
+}
+
+.table tfoot td {
+  font-weight: 600;
+  border-bottom: none;
+}
+
+.table .empty {
+  text-align: center;
+  color: #7b8794;
+}
+
+.table tr.inactive td {
+  color: #9aa5b1;
+}
+
+.error {
+  background: #fee2e2;
+  color: #991b1b;
+  padding: 10px 12px;
+  border-radius: 6px;
+}
+
+.hint {
+  margin: 0;
+  font-size: 13px;
+  color: #b45309;
+}
+
+.sticker {
+  display: grid;
+  gap: 4px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border-radius: 8px;
+  color: #1f2933;
+}
+
+.sticker strong {
+  font-size: 18px;
+}
+
+.sticker-green {
+  background: #bbf7d0;
+  border: 2px solid #22c55e;
+}
+
+.sticker-yellow {
+  background: #fef08a;
+  border: 2px solid #eab308;
+}
+
+.sticker-red {
+  background: #fecaca;
+  border: 2px solid #ef4444;
+}
